@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagrama de Classes - Campeonato E-Sports">
+    <mxGraphModel dx="1200" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="jogador" value="&lt;b&gt;Jogador&lt;/b&gt;&lt;hr&gt;nome&lt;br&gt;nickname&lt;br&gt;turma&lt;hr&gt;__init__()&lt;br&gt;exibir_dados()" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" vertex="1" parent="1">
+          <mxGeometry x="70" y="90" width="340" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipe" value="&lt;b&gt;Equipe&lt;/b&gt;&lt;hr&gt;nome&lt;br&gt;jogo&lt;br&gt;jogadores&lt;hr&gt;__init__()&lt;br&gt;adicionar_jogador()&lt;br&gt;remover_jogador()&lt;br&gt;buscar_jogador()&lt;br&gt;quantidade_jogadores()&lt;br&gt;exibir_resumo()&lt;br&gt;exibir_jogadores()" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" vertex="1" parent="1">
+          <mxGeometry x="770" y="90" width="360" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="campeonato" value="&lt;b&gt;Campeonato&lt;/b&gt;&lt;hr&gt;jogadores&lt;br&gt;equipes&lt;hr&gt;__init__()&lt;br&gt;cadastrar_jogador()&lt;br&gt;cadastrar_equipe()&lt;br&gt;buscar_jogador()&lt;br&gt;buscar_equipe_do_jogador()&lt;br&gt;adicionar_jogador_em_equipe()&lt;br&gt;remover_jogador_de_equipe()&lt;br&gt;listar_jogadores()&lt;br&gt;listar_equipes()" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" vertex="1" parent="1">
+          <mxGeometry x="400" y="460" width="400" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" value="contém vários" style="endArrow=diamondThin;html=1;rounded=0;" edge="1" parent="1" source="campeonato" target="jogador">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" value="contém várias" style="endArrow=diamondThin;html=1;rounded=0;" edge="1" parent="1" source="campeonato" target="equipe">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" value="jogadores: lista de Jogador" style="endArrow=diamondThin;html=1;rounded=0;" edge="1" parent="1" source="equipe" target="jogador">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
